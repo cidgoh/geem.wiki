@@ -8,6 +8,6 @@ Developers, to see the GEEM portal or form renderer, you will need to access the
 
     > python -m SimpleHTTPServer
 
-Then load the index.html file (usually at the address http://localhost:8000/portal.html ) into a Chrome browser.
+Then load the index.html file (usually at the address http://localhost:8000/index.html ) into a Chrome browser.
 
 Currently, if inappropriate relations between entities exist, circular loops might be possible in rendering form elements. A recursive depth limit of 20 descendant form elements has been instituted for the form rendering. A loop that exceeds this amount is exited, and is reported in the browser's javascript console as an "AWOL loop".
