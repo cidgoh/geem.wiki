@@ -1,0 +1,17 @@
+## GEEM Ontology-driven specifications
+
+GEEM provides a number of annotations and relations for enhancing the display of ontology terms and entities as web forms and specifications.  A GEEM ontology driven specification is located under an OBI "data representational model" class. A minimum set of OBI, RO and other ontology terms are currently provided in the OBOFoundry compatible geem_import.owl file (a starter kit). It is at the discretion of an ontology curator whether this structure exists within their application ontology directly, or as an import file, or a stand-alone ontology file that draws the necessary parts from the application ontology.
+
+At the very least, a standard is composed of one or more categorical or numeric fields of information. A categorical selection may be from a flat list of choices, or from a hierarchic tree of choices. A numeric selection may have a particular numeric data type associated with it, as well it may have a unit (drawn from the Unit Ontology). A standard can also have other standard components as its parts. 
+
+* Each GEEM specification must be a subclass of the OBI data representational model. 
+* GenEpiO introduces a "has primitive value spec" object-property relationship for a measurable that indicates what XML xmls:XXXXX data type it is (allowed types are those supported by OWL 2.0, see XSD datatypes section in <https://www.w3.org/TR/rdf-mt/>). Typically one adds an axiom like "'has primitive value spec' some xmls:float" to a measurable datum.
+* In Protege, one can place additional constraints on primitive data type content:
+Integers can have ranges specified: 'has primitive value spec' some unsignedByte[>= "0"^^unsignedByte , <= "14"^^unsignedByte]
+* Strings can have min/max/exact length specified: 'has primitive value spec' max 1 string[maxLength "6"^^string]
+* Strings can have regular expression matching: (e.g. for e-coli serotype K antigen) 'has primitive value spec' some string[pattern "K(1|2a|2ac|3|4|5|6|7|8|9|10|11|12|13|14|15|16|18a|18ab|19|... |101|102|103|X104|X105|X106)"]"
+* Categorical selection items can be enhanced with dynamic ontology lookup (of source ontology of selected term id) via a "'UI preferred feature'=lookup" annotation.
+* One or more permissible units can be added to a measurable by using the OBI "has measurement unit label" object property, e.g. for "pH measurement" one can state "'has measurement unit label' some pH". The ontology's list of units needs to be prepared of course; we've tried to use the Units Ontology ([UO](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3468815/)) for most of GenEpiO's units. (In the future we aim to demonstrate unit conversion during data input in GEEM forms).
+* Every specification categorical variable (picklist) must be made a member (subclass of) the GenEpiO "categorical tree specification" class. This class has an "'has primitive value spec' some anyURI" which is inherited by its members.
+* To indicate that a particular categorical or measurable field is part of a form/report group, use the OBI "has component" (RO_0002351) relation to connect the field, e.g. "'line list row record' 'has component' some 'symptom record'".
+
