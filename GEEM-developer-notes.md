@@ -4,7 +4,7 @@ To convert an OBI compatible OWL ontology into a json data structure that GEEM c
 
 (The script may require that you install the python rdflib module). If the input ontology file has import files, the script assumes they are located in an "imports/" folder under the ontology main file. Currently the script outputs a data/ontology/[base name of ontology file].json file. The GEEM portal or the GEEM form renderer only needs this file to display the related web forms and specification formats.
 
-Developers, to see the GEEM portal or form renderer, you will need to access the GEEM index.html page through a webserver. An easy way to do that is to run a minimal python webserver in the same directory:
+To see the GEEM portal or form renderer, you will need to access the GEEM index.html page through a webserver. An easy way to do that is to run a minimal python webserver in the same directory:
 
     > python -m SimpleHTTPServer
 
