@@ -20,7 +20,7 @@ To download a JSON or excel specification from a data representational model or 
 
 ### My packages
 
-A user can update, delete or share packages that they own.  
+A user can update, delete or share packages that they own. [To Do] 
 
 * Select a package to adjust its name or description. [To Do]
 * Upgrading a package involves changing its ontology version number(s). A differential list of changes is provided so that decisions can be made about what new terms to accept or filter out.[To Do]
