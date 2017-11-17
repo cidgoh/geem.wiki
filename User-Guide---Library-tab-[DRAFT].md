@@ -12,11 +12,11 @@ To download a JSON or excel specification from a data representational model or 
 
 ### Ontology section
 
-... 
+Details about a selected ontology or package are shown here. All other tabs focus on the selected resource. Note that browsing, searching and shopping for terms can only involve one version of an ontology or package at a time.
 
 ### Shared packages
 
-...
+Packages that other users have shared (as informal specifications, or official or defacto standards) appear here.
 
 ### My packages
 
