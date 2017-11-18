@@ -1,6 +1,10 @@
 ## GEEM Ontology-driven specifications
 
-GEEM provides a number of annotations and relations for enhancing the display of ontology terms and entities as web forms and specifications.  A GEEM ontology driven specification is located under an OBI "data representational model" class. A minimum set of OBI, RO and other ontology terms are currently provided in the OBOFoundry compatible geem_import.owl file (a starter kit). It is at the discretion of an ontology curator whether this structure exists within their application ontology directly, or as an import file, or a stand-alone ontology file that draws the necessary parts from the application ontology. In addition units from a unit ontology will need to be imported for any scalar values that require them.
+GEEM provides a number of annotations and relations for enhancing the display of ontology terms and entities as web forms and specifications.  A GEEM ontology driven specification is located under an OBI "data representational model" class. The minimum set of OBI, RO and other ontology terms are currently provided in a [geem_import.owl](https://raw.githubusercontent.com/GenEpiO/geem/master/geem_import.owl) "starter kit" import file that can be added to an application ontology. It is at the discretion of an ontology curator whether this structure exists within their application ontology directly, or as an import file, or a stand-alone ontology file that draws the necessary parts from the application ontology. In addition units from a unit ontology will need to be imported for any scalar values that require them.
+
+![GEEM ontology-encoded specifications](https://github.com/GenEpiO/geem/blob/master/docs/images/GEEM_field_design.png)
+
+_Example of a GEEM compatible specification for an NCBI Antibiogram standard data submission_
 
 At the very least, a standard is composed of one or more categorical or numeric fields of information. A categorical selection may be from a flat list of choices, or from a hierarchic tree of choices. A numeric selection may have a particular numeric data type associated with it, as well it may have a unit (drawn from the Unit Ontology). A standard can also have other standard components as its parts. 
 
