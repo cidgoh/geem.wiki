@@ -1,10 +1,14 @@
-Currently GEEM software produces an entirely stand-alone, static website driven by selected JSON specification files that have been generated from the jsonimo.py ontology conversion script. (This will become a database driven website as user login and package management are added). To generate a JSON data structure that GEEM can search and browse, run the command line:
+Currently GEEM software produces an entirely stand-alone, static website driven by selected JSON specification files that have been generated from the jsonimo.py ontology conversion script. (This will become a database driven website as user login and package management are added). The general approach for setting up GEEM display of application ontology content is diagrammed below.
+
+![GEEM site generation](https://github.com/GenEpiO/geem/blob/master/docs/images/GEEM_site_generation.png)
+
+To generate a JSON data structure that GEEM can search and browse, run the command line:
 
     > jsonimo.py [path to ontology input OWL file]
 
 Currently the script outputs a data/ontology/[base name of ontology file].json file. (The script may require that you install the python rdflib module). If the input ontology file has import files, the script assumes they are located in an "imports/" folder under the ontology main file. The GEEM portal or the GEEM form renderer only needs this file to display the related web forms and specification formats.
 
-To see the GEEM portal or form renderer, you will need to access the GEEM index.html page through a webserver. An easy way to do that is to run a minimal python webserver in the same directory:
+To see the GEEM portal or form renderer, you will need to access the GEEM index.html page through a webserver. For testing, an easy way to do that is to run a minimal python webserver in the same directory:
 
     > python -m SimpleHTTPServer
 
