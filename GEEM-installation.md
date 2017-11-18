@@ -1,4 +1,4 @@
-Currently GEEM software produces an entirely stand-alone, static website driven by selected JSON specification files that have been generated from the jsonimo.py ontology conversion script. (This will become a database driven website as user login and package management are added). The general approach for setting up GEEM display of application ontology content is diagrammed below.
+Currently GEEM software produces an entirely stand-alone, static website driven by selected JSON specification files that have been generated from the jsonimo.py ontology conversion script. (This will become a database driven website as user login and package management are added). The general approach for setting up GEEM display of application ontology content is diagrammed below. For GEEM to work, an application ontology must be annotated according to GEEM requirements, as documented in the GEEM Wiki "Curation" pages.
 
 ![GEEM site generation](https://github.com/GenEpiO/geem/blob/master/docs/images/GEEM_site_generation.png)
 
