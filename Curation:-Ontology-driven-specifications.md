@@ -6,7 +6,7 @@ GEEM provides a number of annotations and relations for enhancing the display of
 
 ![GEEM ontology-encoded specifications](https://github.com/GenEpiO/geem/blob/master/docs/images/GEEM_field_design.png)
 
-_Example of a GEEM compatible specification for an NCBI Antibiogram standard data submission_
+_Example of a GEEM compatible specification for an NCBI Antibiogram standard data submission which the GenEpiO ontology contains._
 
 At the very least, a standard is composed of one or more categorical or numeric fields of information. A categorical selection may be from a flat list of choices, or from a hierarchic tree of choices. A numeric selection may have a particular numeric data type associated with it, as well it may have a unit (drawn from the Unit Ontology). A standard can also have other standard components as its parts. 
 
