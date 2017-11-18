@@ -8,11 +8,11 @@ _Screenshot of GEEM Portal for reviewing and downloading specifications and stan
 
 A key motivation for this design is the idea that ontology vocabularies should be at the core of a star network data conversion model to connect domain-specific data silos. Rather than entertain peer-to-peer data conversion projects, a data silo curator can develop a converter for the ontology "hub" vocabulary. GEEM works with <http://OBOFoundry.org/> family of ontologies expressed in OWL 2.0, enabling an ontology curator to create a specification for each set of numeric, categorical, or ordinal fields they wish to share in a more structured way. GEEM expects these specifications to be placed under the Ontology For Biomedical Investigation (OBI) "data representational model" class. Popular open source tools like [Stanford's Protege](https://protege.stanford.edu/) can be used to curate these specifications along with the ontologies they are composed of.
 
+A pragmatic use-case for developing specifications is to begin with standards for data repository submissions. Our test cases so far involve mainly a variety of genomic sequence curation and submission standards described in the Genomic Epidemiology Ontology ([GenEpiO](http://genepio.org)).
+
 ![GEEM standards](https://github.com/GenEpiO/geem/blob/master/docs/images/GEEM_design_2.png)
 
 _Example of how a particular standard - the NCBI Antibiogram Standard for data submissions - can be organized within a family of related standards, and annotated for GEEM display_
-
-A pragmatic use-case for developing specifications is to begin with standards for data repository submissions. Our test cases so far involve mainly a variety of genomic sequence curation and submission standards described in the Genomic Epidemiology Ontology ([GenEpiO](http://genepio.org)).
 
 Ontology development introduces extra complexity over and above regular data dictionaries and object oriented design schemas. GEEM aims to show the benefits delivered by an ontology approach via tangible web forms and downloadable specifications in JSON, YAML and soon Microsoft Excel templates. 
 
