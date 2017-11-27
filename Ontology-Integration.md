@@ -56,3 +56,31 @@ table_symptom_lookup
 
 (If convenient, consider merge all term lookup terms into a single "table_lookup" with id, label, and list name columns.)
 
+### Record key-value pairs
+
+Contextual data fields may even be distinguished by ontology identifiers which can act as keys for stored values associated with a given record. This works well with semi-structured data, and can be applied to table column names too.
+In the JSON example below, "symptom" has identifier OGMS_0000020, "date of birth" has identifier EFO_0004950
+
+    {
+        'patient_case_id': 123, 
+        'OGMS_0000020': ['HP_0001945', 'HP_0012735'],
+        'EFO_0004950': '1998-03-01',
+    ...
+
+### Auxiliary records
+
+A given database record can be associated with an ancillary data structure that captures the ontology terms used to describe that record. This hybrid system allows a traditional RDBM system to be augmented with ontology driven information without having to change the RDBM component design. 
+
+The example above pertains to this situation when a traditional relational database record exists for each patient_case_id.
+
+### Graph-based database content
+
+The traditional relational database structure is replaced with Resource Description Framework (RDF) "triple store" graph content in which each table, linked record and field are restructured as a graph of nodes, links, and associated values. When a "SPARQL endpoint" is included, this makes federated data querying possible.	
+
+An example triple store database engine is [https://www.blazegraph.com/](https://www.blazegraph.com/) which powers Wikidata's querying service.
+
+Note that here differences in approach appear where some ontology communities prefer to have separate terms for phenomena like 'temperature' and datums like 'temperature datum'; as well ontology communities vary in choice of upper level ontology they support, and the  relationships they use to associate or define terms.
+
+### Hybrid approach
+
+A hybrid solution involves a combination of the above approaches, for example, by compiling a graph-based database on a periodic basis from the content of auxiliary records.
