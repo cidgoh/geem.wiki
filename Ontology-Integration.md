@@ -20,7 +20,7 @@ BioCompute objects (https://hive.biochemistry.gwu.edu/htscsrs/biocompute)  illus
 
 A database field that holds controlled vocabulary items may be provided with a lookup table of values - names of countries, disease symptoms etc. These lists can be restructured to use key-value pairs instead, where an ontology identifier is a key for each textual value. (Lookup tables may already have numeric keys which can be converted to ontology URI's.)
 
-This can be enhanced for multilingual access by including a language type column. Lookup tables can even be driven by  online ontology multilingual label and definition content obtained from sources like [OLS](https://www.ebi.ac.uk/ols/index).
+This can be enhanced for multilingual access by including a language type column. Lookup tables can be driven or augmented by online ontology-sourced multilingual label, synonym and definition content obtained from sources like [OLS](https://www.ebi.ac.uk/ols/index).
 
 #### Example database transformation
 
