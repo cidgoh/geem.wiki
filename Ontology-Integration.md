@@ -54,7 +54,7 @@ table_symptom_lookup
 | HP_0001945	| fever |
 | HP_0002315	| headache |
 
-(If convenient, consider merge all term lookup terms into a single "table_lookup" with id, label, and list name columns.)
+(If convenient, consider merging all term lookup terms into a single "table_lookup" with id, label, and list name columns.)
 
 ### Record key-value pairs
 
