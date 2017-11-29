@@ -13,7 +13,7 @@ At the very least, a standard is composed of one or more categorical or numeric 
 * Each GEEM specification must be a subclass of the OBI data representational model. 
 * GenEpiO introduces a "has primitive value spec" object-property relationship for a measurable that indicates what XML xmls:XXXXX data type it is (allowed types are those supported by OWL 2.0, see XSD datatypes section in <https://www.w3.org/TR/rdf-mt/>). Typically one adds an axiom like "'has primitive value spec' some xmls:float" to a measurable datum.
 * In Protege, one can place additional constraints on primitive data type content:
-Integers can have ranges specified: "'has primitive value spec' some unsignedByte[>= 0 , <= 14 ]".  Such limits aren't visible to a reasoner, but they are accessible to data entry validation software to work with.
+Integers can have ranges specified, e.g. "'pH measurement' 'has primitive value spec' some xsd:unsignedByte[>= 0 , <= 14 ]".  Such limits aren't visible to a reasoner, but they are accessible to data entry validation software to work with.
 * Strings can have min/max/exact length specified: 'has primitive value spec' max 1 string[maxLength "6"^^string]
 * Strings can have regular expression matching. For example an "e-coli K antigen" axiom 'has primitive value spec' some string[pattern "K(1|2a|2ac|3|4|5|6|7|8|9|10|11|12|13|14|15|16|18a|18ab|19|... |101|102|103|X104|X105|X106)"]"
 * Categorical selection items can be enhanced with dynamic ontology lookup (of source ontology of selected term id) via a "'UI preferred feature'=lookup" annotation.
