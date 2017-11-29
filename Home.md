@@ -1,6 +1,6 @@
 ## The Genomic Epidemiology Entity Mart Wiki
 
-The Genomic Epidemiology Entity Mart (GEEM) is a portal for examining and downloading ontology-driven specifications for standardized data components. The portal aims to provide subject matter experts and software developers with ways to review, comment on, and utilize ontology terms without the need to be trained in ontology curation or querying, and to show how OWL 2.0 ontologies are a great platform for detailing standards with controlled vocabularies. The GEEM platform is currently in its first round of development, scheduled for completion in the summer of 2018. A prototype of the portal is available at <http://genepio.org/geem/>.
+The Genomic Epidemiology Entity Mart (GEEM) is a prototype website portal for examining and downloading ontology-driven specifications for standardized data components. The portal aims to provide subject matter experts and software developers with ways to review, comment on, and utilize ontology terms without the need to be trained in ontology curation or querying, and to show how OWL 2.0 ontologies are a great platform for detailing standards with controlled vocabularies. The GEEM platform is currently in its first round of development, scheduled for completion in the summer of 2018. A prototype of the portal is available at <http://genepio.org/geem/>.
 
 ![GEEM interface](https://github.com/GenEpiO/geem/blob/master/docs/images/GEEM_interface.png)
 
