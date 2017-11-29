@@ -44,27 +44,27 @@ table_symptom
 
 | patient id | symptom  | date |
 | ---------- | -------- | ---- |
-| 123	| HP_0012735	| 2017/11/20 |
+| 123	| HP:0012735	| 2017/11/20 |
 
 table_symptom_lookup
 
 | id	| label |
 | ----- | ----- |
-| HP_0012735	| cough |
-| HP_0001945	| fever |
-| HP_0002315	| headache |
+| HP:0012735	| cough |
+| HP:0001945	| fever |
+| HP:0002315	| headache |
 
 (If convenient, consider merging all term lookup terms into a single "table_lookup" with id, label, and list name columns.)
 
 ### Record key-value pairs
 
 Contextual data fields may even be distinguished by ontology identifiers which can act as keys for stored values associated with a given record. This works well with semi-structured data, and can be applied to table column names too.
-In the JSON example below, "symptom" has identifier OGMS_0000020, "date of birth" has identifier EFO_0004950
+In the JSON example below, "symptom" has identifier OGMS:0000020, "date of birth" has identifier EFO:0004950
 
     {
         'patient_case_id': 123, 
-        'OGMS_0000020': ['HP_0001945', 'HP_0012735'],
-        'EFO_0004950': '1998-03-01',
+        'OGMS:0000020': ['HP:0001945', 'HP:0012735'],
+        'EFO:0004950': '1998-03-01',
     ...
 
 ### Auxiliary records
