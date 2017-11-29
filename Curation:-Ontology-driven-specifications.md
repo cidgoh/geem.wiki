@@ -2,7 +2,7 @@
 
 GEEM provides a number of annotations and relations for enhancing the display of ontology terms and entities as web forms and specifications.  A GEEM ontology driven specification is located under an OBI "data representational model" class. The minimum set of OBI, RO and other ontology terms are currently provided in a [geem_import.owl](https://raw.githubusercontent.com/GenEpiO/geem/master/geem_import.owl) "starter kit" import file that can be added to an application ontology. It is at the discretion of an ontology curator whether this structure exists within their application ontology directly, or as an import file, or a stand-alone ontology file that draws the necessary parts from the application ontology. In addition units from a unit ontology will need to be imported for any scalar values that require them.
 
-*Note that ontology identifiers given in examples may change if terms are relocated to appropriate ontologies. Documentation of such term replacement is provided in the GenEpiO ontology (and is important curation practice for all ontologies).*
+*Note that ontology identifiers given in examples may change if terms are relocated to appropriate ontologies. It is important to include documentation of such term replacement (using for example "replaced by" annotations) in an ontology.*
 
 ![GEEM ontology-encoded specifications](https://github.com/GenEpiO/geem/blob/master/docs/images/GEEM_field_design.png)
 
