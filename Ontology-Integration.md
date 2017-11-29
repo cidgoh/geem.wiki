@@ -69,7 +69,7 @@ In the JSON example below, "symptom" has identifier OGMS_0000020, "date of birth
 
 ### Auxiliary records
 
-A given database record can be associated with an ancillary data structure that captures the ontology terms used to describe that record. This hybrid system allows a traditional RDBM system to be augmented with ontology driven information without having to change the RDBM component design. 
+A given database record can be associated with an auxiliary data structure that captures the ontology terms used to describe that record. This hybrid system allows a traditional RDBM system to be augmented with ontology driven information without having to change the RDBM component design. 
 
 The example above pertains to this situation when a traditional relational database record exists for each patient_case_id.
 
