@@ -1,6 +1,6 @@
 An ontology can be implemented within a database to varying degrees. At a minimum, use of ontology ids provides disambiguation about the content of a record and offers standards-driven choices; at the other extreme a full ontology representation implementation directly enables federated data querying according to Semantic Web standards. Lesser implementations require extra work to enable ontology-driven querying but may be satisfactory for data exchange.
 
-The approaches below all depend on the reliable mapping of database content to ontology term identifiers available online as Uniform Resource Identifiers ([URIs](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier), like [http://purl.obolibrary.org/obo/HP_0012735](http://purl.obolibrary.org/obo/HP_0012735). This can be shortened with the use of namespace prefixes, e.g. "HP:0012735" which data export and reporting functions can expand back to a term's full URI.  Note that the [JSON-LD](https://json-ld.org) data format is suited to prefix documentation - see [compact IRIs](https://json-ld.org/spec/ED/json-ld-syntax/20120522/#compact-iris). OBOFoundry maintains a list of its ontology prefixes in JSON-LD [here](https://github.com/OBOFoundry/OBOFoundry.github.io/blob/master/registry/obo_context.jsonld).
+The approaches below all depend on the reliable mapping of database content to ontology term identifiers available online as Uniform Resource Identifiers ([URIs](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier), like [http://purl.obolibrary.org/obo/HP_0012735](http://purl.obolibrary.org/obo/HP_0012735). This can be shortened with the use of namespace prefixes, e.g. "HP:0012735" which data export and reporting functions can expand back to a term's full URI.  Note that the [JSON-LD](https://json-ld.org) data format is encouraged because it is suited to prefix documentation - see [compact IRIs](https://json-ld.org/spec/ED/json-ld-syntax/20120522/#compact-iris). OBOFoundry maintains a list of its ontology prefixes in JSON-LD [here](https://github.com/OBOFoundry/OBOFoundry.github.io/blob/master/registry/obo_context.jsonld).
 
 ### Tagging or embedding
 
@@ -20,7 +20,7 @@ BioCompute objects (https://hive.biochemistry.gwu.edu/htscsrs/biocompute)  illus
 
 A database field that holds controlled vocabulary items may be provided with a lookup table of values - names of countries, disease symptoms etc. These lists can be restructured to use key-value pairs instead, where an ontology identifier is a key for each textual value. (Lookup tables may already have numeric keys which can be converted to ontology URI's.)
 
-This can be enhanced for multilingual access by including a language type column. Lookup tables can be driven or augmented by online ontology-sourced multilingual label, synonym and definition content obtained from sources like [OLS](https://www.ebi.ac.uk/ols/index).
+This can be enhanced for multilingual access by including a language type column. Lookup tables can be driven or augmented by online ontology-sourced multilingual label, synonym and definition content obtained from sources like [OLS](https://www.ebi.ac.uk/ols/index), [Ontobee](http://ontobee.org), [Ontofox](http://ontofox.hegroup.org), and [BioPortal](http://bioportal.bioontology.org).
 
 #### Example database transformation
 
@@ -54,18 +54,26 @@ table_symptom_lookup
 | HP:0001945	| fever |
 | HP:0002315	| headache |
 
-(If convenient, consider merging all term lookup terms into a single "table_lookup" with id, label, and list name columns.)
+If convenient, consider merging all term lookup terms into a single manageable "table_lookup" with id, label, and list name columns.
 
 ### Record key-value pairs
 
 Contextual data fields may even be distinguished by ontology identifiers which can act as keys for stored values associated with a given record. This works well with semi-structured data, and can be applied to table column names too.
-In the JSON example below, "symptom" has identifier OGMS:0000020, "date of birth" has identifier EFO:0004950
+In the basic JSON example below, "symptom" has identifier OGMS:0000020, "date of birth" has identifier EFO:0004950
 
     {
         'patient_case_id': 123, 
         'OGMS:0000020': ['HP:0001945', 'HP:0012735'],
         'EFO:0004950': '1998-03-01',
     ...
+
+### The JSON-LD format
+
+Using the Semantic-web friendly JSON-LD format enables a simpler translation of content to triple store datasets, but only if additional semantics are taken care of.  For example, the OGMS:0000020 "symptom" entity referenced above is defined as a quality of a patient, whereas to support conversion of JSON-LD object content directly, an object property like "has quality" or "has symptom" would be a better choice.  JSON-LD enables the definition of object properties and attributes (so that one can qualify textual values by an ISO 639-1 Code language code). 
+
+A simple JSON-LD example leaning heavily on schema.org: https://cedric-dumont.com/2014/12/13/using-ontologies-and-json-ld-to-describe-a-product/
+An example showing a simple "toy" ontology itself expressed in JSON-LD: https://gist.github.com/stain/7690362
+A paper on using a scientific measurement oriented ontology to describe data points and datasets: [SciData: a data model and ontology for semantic representation of scientific data](https://link.springer.com/article/10.1186/s13321-016-0168-9)
 
 ### Auxiliary records
 
@@ -79,7 +87,7 @@ The traditional relational database structure is replaced with Resource Descript
 
 An example triple store database engine is [https://www.blazegraph.com/](https://www.blazegraph.com/) which powers Wikidata's querying service.
 
-Note that here differences in approach appear where some ontology communities prefer to have separate terms for phenomena like 'temperature' and datums like 'temperature datum'; as well ontology communities vary in choice of upper level ontology they support, and the  relationships they use to associate or define terms.
+Note that here differences in approach appear where some ontology communities prefer to have separate terms for phenomena like 'temperature' and datums like 'temperature datum'; as well ontology communities vary in choice of upper level ontology they support, and the relationships they use to associate or define terms. Ontology-driven data representations usually adopt a philosophy of encouraging either a minimal set of relation types, or a greater number of nuanced relation types. A representation with few relations (e.g. just "subclass of, has part, has quality") is easier to know how to query, but entities have to be represented by more compound parts. On the other hand, allowing a greater number of nuanced relations lessens the number of compound components that an entity needs, but the relations then must be learned in order to query.  For example a person can have a "has birthday" object property pointing to some datetime value.  Alternately a patient can be associated with a "birth event" which is a subclass of an "Event" class (as are "death event, wedding event, 1st tooth out event etc."), with "has quality" some datetime value. Each solution may entail different logical expressivity or reasoning capability, and may require different data structure conversion steps when integrating with 3rd party systems.
 
 ### Hybrid approach
 
