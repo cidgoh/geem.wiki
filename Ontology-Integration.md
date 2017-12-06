@@ -85,10 +85,12 @@ The traditional relational database structure is replaced with Resource Descript
 
 An example triple store database engine is [https://www.blazegraph.com/](https://www.blazegraph.com/) which powers Wikidata's querying service.
 
-Note that here differences in approach appear where some ontology communities prefer to have separate terms for phenomena like 'temperature' and datums like 'temperature datum'; as well ontology communities vary in choice of upper level ontology they support, and the relationships they use to associate or define terms. 
-
-Ontology-driven data representations usually adopt a philosophy of encouraging either a minimal set of relation types, or a greater number of nuanced relation types. A representation with few relations (e.g. just "subclass of, has part, has quality") is easier to know how to query, but entities have to be represented by more compound parts. On the other hand, allowing a greater number of nuanced relations lessens the number of compound components that an entity needs, but the relations then must be learned in order to query.  For example a person can have a "has birthday" object property which can hold a datetime value.  Alternately a person can be associated with a "birth event" which is a subclass of an "Event" class (as are "death event, wedding event, 1st tooth out event etc."), and which has a "has value" data property that holds a datetime value. Each approach entails different logical expressivity or reasoning capability, and may require different data structure conversion steps when integrating with 3rd party systems.
-
 ### Hybrid approach
 
 A hybrid solution involves a combination of the above approaches, for example, by compiling a graph-based database on a periodic basis from the content of auxiliary records.
+
+### General design notes
+
+Note that as one tries to mirror the structural component of ontologies (enabled by one's choice of relations that link data together), differences in approach between ontology communities become apparent. There are a variety of upper level ontologies to choose from, each with their own fundamental relations, and other nuances, such as having separate terms for phenomena like 'temperature' and datums like 'temperature datum'.
+
+Ontology-driven data projects usually adopt a philosophy of encouraging either a minimal set of relation types, or a greater number of nuanced relation types. A schema with few relations (e.g. just "subclass of, has part, has quality") is easier to know how to query, but entities have to be represented by more compound parts. On the other hand, allowing a greater number of nuanced relations lessens the number of compound components that an entity needs, but the unique schema relations then must be learned in order to query.  For example a person can have a "has birthday" object property which can hold a datetime value.  Alternately a person can be associated with a "birth event" which is a subclass of an "Event" class (as are "death event, wedding event, 1st tooth out event etc."), and which has a "has value" data property that holds a datetime value. Each approach entails different logical expressivity or reasoning capability, and may require different data structure conversion steps when integrating with 3rd party systems.
