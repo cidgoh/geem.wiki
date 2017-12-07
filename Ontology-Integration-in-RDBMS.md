@@ -11,7 +11,7 @@ BioCompute objects (https://hive.biochemistry.gwu.edu/htscsrs/biocompute)  illus
     {
     "object_id": 1298, 
     "type_id": 381, 
-    "name": "Identification of recombinant antihemophilic factor VII [UniProt:P00451] inhibitor SNPs [SO:0000694] in human [taxID:9606] blood [UBERON:0000178] extracted from patients with hemophilia A [DOID:12134]", 
+    "name": "Identification of recombinant antihemophilic factor VII **[UniProt:P00451]** inhibitor SNPs **[SO:0000694]** in human **[taxID:9606]** blood **[UBERON:0000178]** extracted from patients with hemophilia A **[DOID:12134]**", 
     "title": "Identification of recombinant antihemophilic factor", 
     "version": "1.0", 
     ... 
