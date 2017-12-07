@@ -69,7 +69,7 @@ In the basic JSON example below, "symptom" has identifier OGMS:0000020, "date of
 
 ### The JSON-LD format
 
-Using the Semantic-web friendly JSON-LD format enables a simpler translation of content to triple store datasets, but only if additional semantics are taken care of.  For example, the OGMS:0000020 "symptom" entity referenced above is defined as a quality of a patient, whereas to support conversion of JSON-LD object content directly, an object property like "has quality" or "has symptom" would be a better choice.  JSON-LD enables the definition of object properties and attributes (so that for example one can use "@language" attribute to qualify a text field value as being in a particular language). 
+Using the Semantic-web friendly JSON-LD format enables a simpler translation of content to triple store datasets, but only if additional semantics are taken care of.  For example, the OGMS:0000020 "symptom" entity referenced above is defined as a quality of a patient, whereas to support conversion of JSON-LD object content directly to subject-predicate-object triples, an object property like "has quality" or "has symptom" would be a better choice.  JSON-LD enables the definition of object properties and attributes. (JSON-LD even allows one to use a "@language" attribute to qualify a text field value as being in a particular language much like the way this is done in OWL).
 
 A simple JSON-LD example leaning heavily on schema.org: https://cedric-dumont.com/2014/12/13/using-ontologies-and-json-ld-to-describe-a-product/. An example showing a simple "toy" ontology itself expressed in JSON-LD: https://gist.github.com/stain/7690362. A paper on using a scientific measurement oriented ontology to describe data points and datasets: [SciData: a data model and ontology for semantic representation of scientific data](https://link.springer.com/article/10.1186/s13321-016-0168-9) - see figures 14/15/16 for a simplified representation.
 
@@ -81,9 +81,9 @@ The example above pertains to this situation when a traditional relational datab
 
 ### Graph-based database content
 
-The traditional relational database structure is replaced with Resource Description Framework (RDF) "triple store" graph content in which each table, linked record and field are restructured as a graph of nodes, links, and associated values. When a "SPARQL endpoint" is included, this makes federated data querying possible.	
+The traditional relational database structure is replaced with Resource Description Framework (RDF) "triple store" graph content in which each table, linked record and field are restructured as a graph of nodes, links, and associated values. When an internet-accessible "SPARQL endpoint" is included, this makes federated data querying possible.	
 
-An example triple store database engine is [https://www.blazegraph.com/](https://www.blazegraph.com/) which powers Wikidata's querying service.
+An example triple store database engine is [https://www.blazegraph.com/](https://www.blazegraph.com/) which powers [Wikidata](https://www.wikidata.org).
 
 ### Hybrid approach
 
