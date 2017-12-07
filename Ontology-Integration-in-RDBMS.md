@@ -6,12 +6,12 @@ The approaches below all depend on the reliable mapping of database content to o
 
 Ontology terms can be placed directly within words or phrases of text they have been matched to. Such tagged text can be placed directly within database fields, and can be extracted for search indexing or display hyperlinking; some care is required to ensure text expressions don't conflict with the tagging mechanism. 
 
-BioCompute objects (https://hive.biochemistry.gwu.edu/htscsrs/biocompute)  illustrate this, e.g. https://hive.biochemistry.gwu.edu/tst/biocompute/view/1298/)
+BioCompute objects (https://hive.biochemistry.gwu.edu/htscsrs/biocompute)  illustrate this, e.g. https://hive.biochemistry.gwu.edu/tst/biocompute/view/1298/) where ontology terms are imbedded in brackets in the name field:
 
     {
     "object_id": 1298, 
     "type_id": 381, 
-    "name": "Identification of recombinant antihemophilic factor VII **[UniProt:P00451]** inhibitor SNPs **[SO:0000694]** in human **[taxID:9606]** blood **[UBERON:0000178]** extracted from patients with hemophilia A **[DOID:12134]**", 
+    "name": "Identification of recombinant antihemophilic factor VII [UniProt:P00451] inhibitor SNPs [SO:0000694] in human [taxID:9606] blood [UBERON:0000178] extracted from patients with hemophilia A [DOID:12134]", 
     "title": "Identification of recombinant antihemophilic factor", 
     "version": "1.0", 
     ... 
