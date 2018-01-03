@@ -91,7 +91,7 @@ A hybrid solution involves a combination of the above approaches, for example, b
 
 ### Accessing relational database content as RDF
 
-There are various platforms for providing relational database content in RDF format. A Postgress table field can be an array of values, e.g. a record may have fields and values [name:dan, parents:{ruby,bob}, children:{mary,lou,sandra}] which makes for easier conversion to triples.  [R2RML](www.w3.org/TR/r2rml) is a standard for mapping relational databases to RDF, with various implementations, e.g. [r2rml-parser](https://github.com/nkons/r2rml-parser). [Ontop](http://ontop.inf.unibz.it) provides SPARQL access to a SQL database via configurable R2RML mapping files that convert SPARQL to SQL queries on-the-fly.  [D2RQ](http://d2rq.org/) is a tool for accessing relational databases as read-only RDF Graphs.
+There are various platforms for providing relational database content in RDF format. A Postgress table field can be an array of values, e.g. a record may have fields and values [name:dan, parents:{ruby,bob}, children:{mary,lou,sandra}] which makes for easier conversion to triples.  [R2RML](www.w3.org/TR/r2rml) is a standard for mapping relational databases to RDF, with various implementations, e.g. [r2rml-parser](https://github.com/nkons/r2rml-parser). [Ontop](http://ontop.inf.unibz.it) provides SPARQL access to a SQL database via configurable R2RML mapping files that convert SPARQL to SQL queries on-the-fly.  [D2RQ](http://d2rq.org/) is a tool for accessing relational databases as read-only RDF Graphs.  Conversion of tabular data to RDF can also be achieved with [Karma](http://usc-isi-i2.github.io/karma/).
 
 ### General design notes
 
