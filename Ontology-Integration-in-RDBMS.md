@@ -69,7 +69,7 @@ In the basic JSON example below, "symptom" has identifier OGMS:0000020, "date of
 
 ### The JSON-LD format
 
-Using the Semantic-web friendly JSON-LD format enables a simpler translation of content to triple store datasets, but only if additional semantics are taken care of.  For example, the OGMS:0000020 "symptom" entity referenced above is defined as a quality of a patient, whereas to support conversion of JSON-LD object content directly to subject-predicate-object triples, an object property like "has quality" or "has symptom" would be a better choice.  JSON-LD enables the definition of object properties and attributes. (JSON-LD even allows one to use a "@language" attribute to qualify a text field value as being in a particular language much like the way this is done in OWL).
+Using the Semantic-web friendly JSON-LD format enables a simpler translation of content to "triple store" datasets, but only if additional semantics are taken care of.  For example, the OGMS:0000020 "symptom" entity referenced above is defined as a quality of a patient, whereas to support conversion of JSON-LD object content directly to subject-predicate-object triples, an object property like "has quality" or "has symptom" would be a better choice.  JSON-LD enables the definition of object properties and attributes. (JSON-LD even allows one to use a "@language" attribute to qualify a text field value as being in a particular language much like the way this is done in OWL).
 
 A simple JSON-LD example leaning heavily on schema.org: https://cedric-dumont.com/2014/12/13/using-ontologies-and-json-ld-to-describe-a-product/. An example showing a simple "toy" ontology itself expressed in JSON-LD: https://gist.github.com/stain/7690362. A paper on using a scientific measurement oriented ontology to describe data points and datasets: [SciData: a data model and ontology for semantic representation of scientific data](https://link.springer.com/article/10.1186/s13321-016-0168-9) - see figures 14/15/16 for a simplified representation.
 
@@ -88,6 +88,10 @@ An example triple store database engine is [https://www.blazegraph.com/](https:/
 ### Hybrid approach
 
 A hybrid solution involves a combination of the above approaches, for example, by compiling a graph-based database on a periodic basis from the content of auxiliary records.
+
+### Accessing Relational Database content as RDF
+
+There are various platforms for providing relational database content in RDF format. A Postgress table field can be an array of values, e.g. a record may have fields and values [name:dan, parents:{ruby,bob}, children:{mary,lou,sandra}] which makes for easier conversion to triples.  [R2RML](www.w3.org/TR/r2rml) is a standard for mapping relational databases to RDF, with various implementations, e.g. [r2rml-parser](https://github.com/nkons/r2rml-parser). [Ontop](http://ontop.inf.unibz.it) provides SPARQL access to a SQL database via configurable R2RML mapping files that convert SPARQL to SQL queries on-the-fly.  [D2RQ](http://d2rq.org/) is a tool for accessing relational databases as read-only RDF Graphs.
 
 ### General design notes
 
