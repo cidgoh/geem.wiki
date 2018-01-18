@@ -9,15 +9,12 @@ The plain-text tabular format options may be the most accessible for software de
 
 Columns in a "nodes" (ontology term) table:
 
-* **datatype**: one of "model", or one of the XML datatypes allowable under OWL.
+* **datatype**: One of the XML datatypes allowable under OWL, or "model", which indicates a grouping of form fields.
 * **path**: Forward slash / delimited list of form parts between top level form and given term or component.
 * **id**: Ontology_id of term or component
 * **uiLabel**: User interface label of term
 * **uiDefinition**: User interface definition for term
 * **help**: User interface help about term.
-
-The following nodes table fields are used in validating the given field:
-
 * **minValue**: For a numeric variable, minimum value constraint
 * **maxValue**: For a numeric variable, maximum value constraint
 * **minLength**: For a string variable, minimum string length constraint
