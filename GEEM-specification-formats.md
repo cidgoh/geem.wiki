@@ -1,6 +1,6 @@
 On the portal.html "Specification" tab, and on the stand-alone form.html "View Specification" menu a choice of specification formats is available for downloading a specification in.
 
-The plain-text tabular format options may be the most accessible for software developers as they spell out the label and definition of each term, as well as synonyms, and numeric and textual field constraints.  Note that this format can mention a particular ontology term more than once - for example the same country list may occur for both billing and shipping parts of a specification.  The tabular format below will list both form fields in full. Note also that the hierarchy of a picklist choice is detailed in its path column.
+The plain-text tabular format options may be the most accessible for software developers as they spell out the label and definition of each term, as well as synonyms, and numeric and textual field constraints.  Note that this format can mention a particular ontology term more than once - for example the same country list may occur for both sample location and specimen collection agency location on a form.  The "GEEM all edges .tsv" file below will repeat both form fields' choices in full.
 
 * **GEEM core nodes .tsv** : The "core" nodes file contains all field terms in a form, except for the underlying choices of categorical input fields.  
 * **GEEM core edges .tsv** : Relations between a parent form element and its underlings are specified here.
@@ -10,7 +10,7 @@ The plain-text tabular format options may be the most accessible for software de
 Columns in a "core/all nodes .tsv" table:
 
 * **datatype**: One of the XML datatypes allowable under OWL, or "model", which indicates a grouping of form fields.
-* **path**: Forward slash / delimited list of form parts between top level form and given term or component.
+* **path**: Forward slash / delimited list of form parts between top level form and given term or component. This is a full path rather than just a parent identifier to avoid ambiguity in the situation where a form field or component like "country" appears in more than one form section.
 * **id**: Ontology_id of term or component
 * **uiLabel**: User interface label of term
 * **uiDefinition**: User interface definition for term
@@ -20,8 +20,8 @@ Columns in a "core/all nodes .tsv" table:
 * **minLength**: For a string variable, minimum string length constraint
 * **maxLength**: For a string variable, maximum string length  constraint
 * **pattern**: A keyword like "email" that describes a pre-defined string format, or a regular expression constraining a textual or numeric field entry.
-* **format**: E.g. "dateFormat:ISO 8601" enables specification of formatting instructions.
-* **preferred_unit**: If a field has more than one unit choice, this enables specification of the preferred unit.
+* **format**: E.g. "dateFormat:ISO 8601" enables specification of predefined formats.
+* **preferred_unit**: If a field has more than one unit choice, this indicates the preferred unit.
 
 Columns in a "core/all edges .tsv" table:
 
