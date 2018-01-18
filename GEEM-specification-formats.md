@@ -12,7 +12,7 @@ Columns in a "nodes" (ontology term) table:
 * datatype: one of "model", or one of the XML datatypes allowable under OWL.
 * path: Forward slash / delimited list of form parts between top level form and given term or component.
 * id: Ontology_id of term or component
-* uiLabel: User Interface label of term
+* uiLabel: User interface label of term
 * uiDefinition: User interface definition for term
 * help: User interface help about term.
 * minValue: For a numeric variable, minimum value constraint
