@@ -33,15 +33,15 @@ Columns in a "core/all edges .tsv" table:
 
 The **form** Json (and Yaml) format is a hierarchic data structure whose elements represent form sections and fields, in order.  Hierarchic categorical picklists are represented as ordered dictionaries within dictionaries, recursively.
 
-* GEEM form.json
-* GEEM form.yaml
+* **GEEM form.json**
+* **GEEM form.yaml**
 
 The **raw** Json (and Yaml) format is in the relatively flat format that is used to drive the GEEM website itself. Each ontology term, including units, gets a top-level entry. The hierarchy of elements in a form are constructed from a given term id, by looking at that term's components and choices (in case of categorical variable fields).
 
-* GEEM raw.json
-* GEEM raw.yaml
+* **GEEM raw.json**
+* **GEEM raw.yaml**
 
-One last format is called the "GEEM form submission", which shows one of many possible ways of submitting form entries.
+One last option is the "**GEEM form submission**" which shows one example of how form entries could be encoded for submission to a server (it isn't a field specification per se.). Implementers may have other needs for form-to-server interaction that require different solutions. 
 
 In the future we have plans to offer the following formats as further methods for gathering, encoding and managing data, and in the case of OntoFox, of reusing ontology components in another ontology:
             
