@@ -2,10 +2,10 @@ On the portal.html "Specification" tab, and on the stand-alone form.html "View S
 
 The plain-text tabular format options may be the most accessible for software developers as they spell out the label and definition of each term, as well as synonyms, and numeric and textual field constraints.  Note that this format can mention a particular ontology term more than once - for example the same country list may occur for both billing and shipping parts of a specification.  The tabular format below will list both form fields in full. Note also that the hierarchy of a picklist choice is detailed in its path column.
 
-* GEEM core nodes .tsv : The "core" nodes file contains all field terms in a form, except for the underlying categorical pick-list choices.  
-* GEEM core edges .tsv : Links between a parent form element and its underlings are specified here.
-* GEEM all nodes .tsv : The "all" nodes file contain all form field terms, including underlying categorical choices.
-* GEEM all edges .tsv : As with core edges, but all links that make up categorical hierarchies are included. 
+* **GEEM core nodes .tsv** : The "core" nodes file contains all field terms in a form, except for the underlying choices of categorical input fields.  
+* **GEEM core edges .tsv** : Relations between a parent form element and its underlings are specified here.
+* **GEEM all nodes .tsv** : The "all" nodes file contain all form field terms, including underlying categorical choices.
+* **GEEM all edges .tsv** : As with core edges, but also includes relations that make up categorical hierarchies. 
 
 Columns in a "nodes" (ontology term) table:
 
