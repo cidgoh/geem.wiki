@@ -7,7 +7,7 @@ The plain-text tabular format options may be the most accessible for software de
 * **GEEM all nodes .tsv** : The "all" nodes file contain all form field terms, including underlying categorical choices.
 * **GEEM all edges .tsv** : As with core edges, but also includes relations that make up categorical hierarchies. 
 
-Columns in a "nodes" (ontology term) table:
+Columns in a "core/all nodes .tsv" table:
 
 * **datatype**: One of the XML datatypes allowable under OWL, or "model", which indicates a grouping of form fields.
 * **path**: Forward slash / delimited list of form parts between top level form and given term or component.
@@ -23,7 +23,7 @@ Columns in a "nodes" (ontology term) table:
 * **format**: E.g. "dateFormat:ISO 8601" enables specification of formatting instructions.
 * **preferred_unit**: If a field has more than one unit choice, this enables specification of the preferred unit.
 
-Columns in an "edges" table:
+Columns in a "core/all edges .tsv" table:
 
 * **relation**: Type of relation existing between parent and child, e.g. "component", or "choice"
 * **path**: parent term (or component) identifier, including path to that parent.
