@@ -41,7 +41,9 @@ The **raw** Json (and Yaml) format is in the relatively flat format that is used
 * **GEEM raw.json**
 * **GEEM raw.yaml**
 
-One last option is the "**GEEM form submission**" which shows one example of how form entries could be encoded for submission to a server (it isn't a field specification per se.). Implementers may have other needs for form-to-server interaction that require different solutions. 
+Form submission of data:
+
+One last option is the "**GEEM form submission**" which shows one example of how form entries could be encoded for submission to a server (it isn't a field specification per se.). Implementers may have other needs for form-to-server interaction that require different solutions.  The prototype GEEM form renderer works off of "GEEM raw.json" specification directly.  *It currently does not implement the minCardinality and maxCardinality restrictions beyond marking whether a field or component is optional or required. In other words, a specification may allow for 3 phone numbers, but the form engine only shows functionality for entering one phone number currently. This will be remedied in the near future.*
 
 In the future we have plans to offer the following formats as further methods for gathering, encoding and managing data, and in the case of OntoFox, of reusing ontology components in another ontology:
             
