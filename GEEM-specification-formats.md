@@ -45,7 +45,9 @@ Form submission of data:
 
 One last option is the "**GEEM form submission**" which shows one example of how form entries could be encoded for submission to a server (it isn't a field specification per se.). Implementers may have other needs for form-to-server interaction that require different solutions.  The prototype GEEM form renderer works off of "GEEM raw.json" specification directly.  *It currently does not implement the minCardinality and maxCardinality restrictions beyond marking whether a field or component is optional or required. In other words, a specification may allow for 3 phone numbers, but the form engine only shows functionality for entering one phone number currently. This will be remedied in the near future.*
 
-In the future we have plans to offer the following formats as further methods for gathering, encoding and managing data, and in the case of OntoFox, of reusing ontology components in another ontology:
+Future formats:
+
+We have plans to offer the following formats as further methods for gathering, encoding and managing data, and in the case of OntoFox, of reusing ontology components in another ontology:
             
 * Microsoft Excel: This will provide a data entry form according to given specification fields.
 * RedCap: The RedCap (http://redcap.vanderbilt.edu) system holds data specifications and provides data management forms driven by them in tablet and mobile phone friendly formats.  GEEM aims to write a RedCap specification format so that ontology-driven standards can more easily be converted into RedCap forms.
