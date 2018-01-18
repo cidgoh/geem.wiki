@@ -46,6 +46,6 @@ One last format is called the "GEEM form submission", which offers just one poss
 In the future we have plans to offer the following formats as further methods for gathering, encoding and managing data, and in the case of OntoFox, of reusing ontology components in another ontology:
             
 * Microsoft Excel: This will provide a data entry form according to given specification fields.
-* RedCap: The RedCap system holds data specifications and provides data management forms driven by them in tablet and mobile phone friendly formats.  GEEM aims to write a RedCap specification format so that ontology-driven standards can more easily be converted into RedCap forms.
-* OntoFox: 
+* RedCap: The RedCap (http://redcap.vanderbilt.edu) system holds data specifications and provides data management forms driven by them in tablet and mobile phone friendly formats.  GEEM aims to write a RedCap specification format so that ontology-driven standards can more easily be converted into RedCap forms.
+* OntoFox: This (http://ontofox.hegroup.org/) system enables generation of an owl file with terms, axioms and annotations directly from given textual term specification file.
 
