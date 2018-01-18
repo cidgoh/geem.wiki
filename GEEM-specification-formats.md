@@ -9,39 +9,39 @@ The plain-text tabular format options may be the most accessible for software de
 
 Columns in a "nodes" (ontology term) table:
 
-* datatype: one of "model", or one of the XML datatypes allowable under OWL.
-* path: Forward slash / delimited list of form parts between top level form and given term or component.
-* id: Ontology_id of term or component
-* uiLabel: User interface label of term
-* uiDefinition: User interface definition for term
-* help: User interface help about term.
-* minValue: For a numeric variable, minimum value constraint
-* maxValue: For a numeric variable, maximum value constraint
-* minLength: For a string variable, minimum string length constraint
-* maxLength: For a string variable, maximum string length  constraint
-* pattern: A keyword like "email" or a regular expression constraining a textual field entry.
-* format: E.g. "dateFormat:ISO 8601" enables specification of formatting instructions 
-* preferred_unit: If a field has more than one unit choice, this enables specification of the preferred unit.
+* **datatype**: one of "model", or one of the XML datatypes allowable under OWL.
+* **path**: Forward slash / delimited list of form parts between top level form and given term or component.
+* **id**: Ontology_id of term or component
+* **uiLabel**: User interface label of term
+* **uiDefinition**: User interface definition for term
+* **help**: User interface help about term.
+* **minValue**: For a numeric variable, minimum value constraint
+* **maxValue**: For a numeric variable, maximum value constraint
+* **minLength**: For a string variable, minimum string length constraint
+* **maxLength**: For a string variable, maximum string length  constraint
+* **pattern**: A keyword like "email" or a regular expression constraining a textual field entry.
+* **format**: E.g. "dateFormat:ISO 8601" enables specification of formatting instructions 
+* **preferred_unit**: If a field has more than one unit choice, this enables specification of the preferred unit.
 
 Columns in an "edges" table:
 
-* relation: Type of relation existing between parent and child, e.g. "component", or "choice"
-* path: parent term (or component) identifier, including path to that parent.
-* child_id: child term (or component) identifier.
-* minCardinality: The minimum number of the child type of entity allowed to exist under parent.
-* maxCardinality: The maximum number of the child type of entity allowed to exist under parent.
+* **relation**: Type of relation existing between parent and child, e.g. "component", or "choice"
+* **path**: parent term (or component) identifier, including path to that parent.
+* **child_id**: child term (or component) identifier.
+* **minCardinality**: The minimum number of the child type of entity allowed to exist under parent.
+* **maxCardinality**: The maximum number of the child type of entity allowed to exist under parent.
 
 The **form** Json (and Yaml) format is a hierarchic data structure whose elements represent form sections and fields, in order.  Hierarchic categorical picklists are represented as ordered dictionaries within dictionaries, recursively.
 
 * GEEM form.json
 * GEEM form.yaml
 
-The raw Json (and Yaml) format is in the relatively flat format that is used to drive the GEEM website itself. Each ontology term, including units, gets a top-level entry. The hierarchy of elements in a form are constructed from a given term id, by looking at that term's components and choices (in case of categorical variable fields).
+The **raw** Json (and Yaml) format is in the relatively flat format that is used to drive the GEEM website itself. Each ontology term, including units, gets a top-level entry. The hierarchy of elements in a form are constructed from a given term id, by looking at that term's components and choices (in case of categorical variable fields).
 
 * GEEM raw.json
 * GEEM raw.yaml
 
-One last format is called the "GEEM form submission", which offers just one possible way of sending in form generated data. 
+One last format is called the "GEEM form submission", which shows one of many possible ways of submitting form entries.
 
 In the future we have plans to offer the following formats as further methods for gathering, encoding and managing data, and in the case of OntoFox, of reusing ontology components in another ontology:
             
