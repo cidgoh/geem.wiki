@@ -15,12 +15,15 @@ Columns in a "nodes" (ontology term) table:
 * **uiLabel**: User interface label of term
 * **uiDefinition**: User interface definition for term
 * **help**: User interface help about term.
+
+The following nodes table fields are used in validating the given field:
+
 * **minValue**: For a numeric variable, minimum value constraint
 * **maxValue**: For a numeric variable, maximum value constraint
 * **minLength**: For a string variable, minimum string length constraint
 * **maxLength**: For a string variable, maximum string length  constraint
-* **pattern**: A keyword like "email" or a regular expression constraining a textual field entry.
-* **format**: E.g. "dateFormat:ISO 8601" enables specification of formatting instructions 
+* **pattern**: A keyword like "email" that describes a pre-defined string format, or a regular expression constraining a textual or numeric field entry.
+* **format**: E.g. "dateFormat:ISO 8601" enables specification of formatting instructions.
 * **preferred_unit**: If a field has more than one unit choice, this enables specification of the preferred unit.
 
 Columns in an "edges" table:
