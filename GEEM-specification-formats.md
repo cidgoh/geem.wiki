@@ -1,11 +1,13 @@
 On the portal.html "Specification" tab, and on the stand-alone form.html "View Specification" menu a choice of formats is available for downloading a specification in.
 
-The plain-text tabular format options may be the most accessible for software developers as they spell out the label and definition of each term, as well as synonyms, and numeric and textual field constraints.  Note that this format can mention a particular ontology term more than once - for example the same country list may occur for both sample location and specimen collection agency location on a form.  The "GEEM all edges .tsv" file below will repeat both form fields' choices in full.  Also note that some categorical pick-list fields have a "lookup" user interface feature set. This is set in the GEEM raw specification in the case where a field's selections are too large or unwieldy to include directly in a form (for example, listing all the municipalities in the world as possible sample sites to pick from). The lookup feature indicates that further choices can be fetched from online ontology lookup services like OLS; however implementers may want to include their own cacheable term lookup system for such functionality. Currently this feature is not listed in the core/all nodes tables.
+The plain-text tabular format options may be the most accessible for software developers as they spell out the label and definition of each term, as well as synonyms, and numeric and textual field constraints.
 
 * **GEEM core nodes .tsv** : The "core" nodes file contains all field terms in a form, except for the underlying choices of categorical input fields.  
 * **GEEM core edges .tsv** : Relations between a parent form element and its underlings are specified here.
-* **GEEM all nodes .tsv** : The "all" nodes file contain all form field terms, including underlying categorical choices.
-* **GEEM all edges .tsv** : As with core edges, but also includes relations that make up categorical hierarchies. 
+* **GEEM all nodes .tsv** : Includes core nodes, but also has all underlying categorical choices.
+* **GEEM all edges .tsv** : Includes core edges, but also has all relations that make up categorical hierarchies. 
+
+Note that a nodes table can list a particular ontology term more than once - for example on a form the same country list may occur for both sample location and specimen collection agency location.  The "GEEM all edges .tsv" file will repeat both form fields' choices in full.  Also note that some categorical pick-list fields have a "lookup" user interface feature set. This is set in the GEEM raw specification in the case where a field's selections are too large or unwieldy to include directly in a form (for example, listing all the municipalities in the world as possible sample sites to pick from). The lookup feature indicates that further choices can be fetched from online ontology lookup services like OLS; however implementers may want to include their own cacheable term lookup system for such functionality. Currently this feature is not listed in the core/all nodes tables.
 
 Columns in a "core/all nodes .tsv" table:
 
