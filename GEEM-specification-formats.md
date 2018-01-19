@@ -1,4 +1,4 @@
-On the portal.html "Specification" tab, and on the stand-alone form.html "View Specification" menu a choice of specification formats is available for downloading a specification in.
+On the portal.html "Specification" tab, and on the stand-alone form.html "View Specification" menu a choice of formats is available for downloading a specification in.
 
 The plain-text tabular format options may be the most accessible for software developers as they spell out the label and definition of each term, as well as synonyms, and numeric and textual field constraints.  Note that this format can mention a particular ontology term more than once - for example the same country list may occur for both sample location and specimen collection agency location on a form.  The "GEEM all edges .tsv" file below will repeat both form fields' choices in full.  Also note that some categorical pick-list fields have a "lookup" user interface feature set. This is set in the GEEM raw specification in the case where a field's selections are too large or unwieldy to include directly in a form (for example, listing all the municipalities in the world as possible sample sites to pick from). The lookup feature indicates that further choices can be fetched from online ontology lookup services like OLS; however implementers may want to include their own cacheable term lookup system for such functionality. Currently this feature is not listed in the core/all nodes tables.
 
@@ -9,8 +9,8 @@ The plain-text tabular format options may be the most accessible for software de
 
 Columns in a "core/all nodes .tsv" table:
 
-* **datatype**: One of the XML datatypes allowable under OWL, or "model", which indicates a grouping of form fields.
-* **path**: Forward slash / delimited list of form parts between top level form and given term or component. This is a full path rather than just a parent identifier to avoid ambiguity in the situation where a form field or component like "country" appears in more than one form section.
+* **datatype**: One of the XML schema datatypes allowable under OWL, or "model", which indicates a grouping of form fields. The xmls:anyURI datatype indicates that given item is a categorical variable or an underlying choice of one.
+* **path**: Forward slash / delimited list of form parts between top level form and given term or component. This is a full path rather than just a parent identifier to avoid ambiguity in the situation where a form field or component appears in more than one form section.
 * **id**: Ontology_id of term or component
 * **uiLabel**: User interface label of term
 * **uiDefinition**: User interface definition for term
