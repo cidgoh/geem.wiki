@@ -58,7 +58,7 @@ If convenient, consider merging all term lookup terms into a single manageable "
 
 | id	| label | language | list_name | synonyms | definition | ui_definition | 
 | ----- | ----- | -------- | --------- | -------- | ---------- | ------------- |
-| HP:0012735	| cough | en | symptom | A sudden, audible expulsion of air from the lungs through a partially closed glottis, preceded by inhalation. | A sudden, audible expulsion of air from the lungs. |
+| HP:0012735	| cough | en | symptom | | A sudden, audible expulsion of air from the lungs through a partially closed glottis, preceded by inhalation. | A sudden, audible expulsion of air from the lungs. |
 | HP:0003326	| myalgia | en | symptom | muscle pain | Pain in muscle. | |
 
 
