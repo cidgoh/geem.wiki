@@ -54,7 +54,14 @@ table_symptom_lookup
 | HP:0001945	| fever |
 | HP:0002315	| headache |
 
-If convenient, consider merging all term lookup terms into a single manageable "table_lookup" with id, label, and list name columns.
+If convenient, consider merging all term lookup terms into a single manageable "table_lookup" with id, label, and list name columns. As well, this lookup table could potentially have synonyms and term definitions updated periodically from an ontology lookup service. Note though that often such definitions are geared to the logical definition of a term rather than common use, so a further "user interface definition" that you curate may be appropriate too.
+
+| id	| label | language | list_name | synonyms | definition | ui_definition | 
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| HP:0012735	| cough | en | symptom | A sudden, audible expulsion of air from the lungs through a partially closed glottis, preceded by inhalation. | A sudden, audible expulsion of air from the lungs. |
+| HP:0003326	| myalgia | en | symptom | muscle pain | Pain in muscle. |
+
+
 
 ### Record key-value pairs
 
