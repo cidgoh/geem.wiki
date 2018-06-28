@@ -63,7 +63,7 @@ If convenient, consider merging all term lookup terms into a single manageable "
 
 #### ontofetch.py
 
-We have an **ontofetch.py** script listed in the root folder of GEEM repository which will process terms of a given OBOFoundry RDF/XML-formatted ontology (by file or URI address) into json and tabular data output for use in software application categorical variable selection lists for example.  Assuming that the ontology's terms are positioned under owl:Thing, this script fetches term id, parent_id, label, definition, deprecated status, term replaced_by id (if any), and a number of other fields, for use in software applications and databases. It is a good place to start to see what an ontology provides for raw terminology in a basic flat format.  In the future we will extend this script to include synchronization of a local vocabulary lookup table that would hold terms from more than one source ontology.
+We have an **ontofetch.py** script listed in the utilities/ folder of GEEM repository which will process terms of a given OBOFoundry RDF/XML-formatted ontology (by file or URI address) into json and tabular data output for use in software application categorical variable selection lists for example.  Assuming that the ontology's terms are positioned under owl:Thing, this script fetches term id, parent_id, label, definition, deprecated status, term replaced_by id (if any), and a number of other fields, for use in software applications and databases. It is a good place to start to see what an ontology provides for raw terminology in a basic flat format.  In the future we will extend this script to include synchronization of a local vocabulary lookup table that would hold terms from more than one source ontology.
 
 ### Record key-value pairs
 
