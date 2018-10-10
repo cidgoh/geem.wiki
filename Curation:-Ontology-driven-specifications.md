@@ -35,7 +35,7 @@ The `Information Content Entity` **`data item`** ([IAO_0000027](http://purl.obol
 
 OBI also has a `measurement datum` ([IAO_0000109](http://purl.obolibrary.org/obo/IAO_0000109)) class intended to name the data item outputs of an assay while avoiding their value specification details. In OBI measurement datums and value specifications have been considered independent classes, with measurement datums (or any ICE term) allowed a parallel value specification via the `has value specification` ([OBI_0001938](http://purl.obolibrary.org/obo/OBI_0001938)) object property. Thus an `age measurement datum` would be linked to a decimal number value specification.  However, because both are so similar in content - capable of having value, unit, and aboutness axioms, it appears that - and this is under discussion - a measurement datum could be situated as a subclass of value specification, with the differentiae that a measurement datum is the 'specified output of' some assay. Similarly transformation, simulation and prediction datums are value specifications that are "specified output of" some data transformation process, simulation process, and prediction process, respectively (these terms are under consideration).
 
-[//]: # (Damion Dooley's note: One could say that measurement datums are abstract outputs of abstract processes, while value specifications are tangible outputs of tangible, low level processes. A weight measurement process outputs a weight measurement datum; a kilogram weighing station outputs a 'kilogram weight value specification'.)
+Under discussion is the idea that measurement datums are abstract outputs of abstract processes, while value specifications are tangible outputs of tangible, low level processes. A weight measurement process outputs a weight measurement datum; a kilogram weighing station outputs a 'kilogram weight value specification'.)
 
 Many assays can output the same value specification, for example the age of a tree in years since planting can be calculated or estimated by tree ring count, carbon 14 analysis, planting date, height etc. Although the process that output a value specification might not be known or formalized in ontology, it may be trusted enough for use in analysis. Consequently a value specification class about age or any other ICE can stand alone, but of course is enriched by `output of` ([RO_0002353](http://purl.obolibrary.org/obo/RO_0002353)) relations to the process(es) that generated it, and in that case, is also provided with a context that has implications for what it is about.
 
@@ -45,7 +45,7 @@ A value specification's primary aboutness is expressed using the **[specifies va
 
 However, the defining characteristic of an `Information Content Entity` is that it is 'about' something. Thus, the scope of the OBI representation of data is to capture the details and characteristics of the information, rather than the thing that it describes. This is a crucial scoping step in developing representations in OBI.
 
-[//]: # (damion notes: Can we say that this suggests that measurement datums and value specifications are allowed to reference the things they are about to 1 degree, but the things they are about shouldn't be relying on information content entities as differentiae? )
+[//]: # (This suggests that measurement datums and value specifications are allowed to reference the things they are about to 1 degree, but the things they are about shouldn't be relying on information content entities as differentiae? )
  
 # Basic Implementation Issues: RDF, OWL, etc. 
 
